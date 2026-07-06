@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export const SITE_URL = "https://mobifit.app";
-export const CONTENT_SIGNAL = "ai-train=no, search=yes, ai-input=no";
+export const CONTENT_SIGNAL = "ai-train=yes, search=yes, ai-input=yes";
 
 type SitemapEntry = {
   path: string;
@@ -14,6 +14,11 @@ export const SITEMAP_ROUTES: SitemapEntry[] = [
     path: "/",
     changeFrequency: "weekly",
     priority: 1,
+  },
+  {
+    path: "/alternativas",
+    changeFrequency: "weekly",
+    priority: 0.9,
   },
   {
     path: "/help",

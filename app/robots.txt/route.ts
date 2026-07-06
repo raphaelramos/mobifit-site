@@ -5,9 +5,13 @@ const robotsBody = [
   "User-agent: *",
   "Allow: /",
   "Disallow: /join",
-  `Content-Signal: ${CONTENT_SIGNAL}`,
+  "Disallow: /account/update-password",
   "",
   `Sitemap: ${SITE_URL}/sitemap.xml`,
+  "",
+  `# GEO / AI crawler signals`,
+  `Content-Signal: ${CONTENT_SIGNAL}`,
+  `Link: <${SITE_URL}/llms.txt>; rel="llms-txt"`,
   "",
 ].join("\n");
 

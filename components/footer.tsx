@@ -31,6 +31,9 @@ export default function Footer() {
                   <Link href="/">{t("home")}</Link>
                 </li>
                 <li>
+                  <Link href="/alternativas">{t("alternatives")}</Link>
+                </li>
+                <li>
                   <a
                     href="https://www.instagram.com/mobifit.app/"
                     target="_blank"

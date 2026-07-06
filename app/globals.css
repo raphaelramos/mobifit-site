@@ -633,8 +633,8 @@ iframe {
 }
 
 .mf-store-buttons {
-  justify-content: flex-start;
-  margin: 0;
+  justify-content: center;
+  margin: 0 auto;
 }
 
 .mf-store-buttons li a {
@@ -1197,3 +1197,219 @@ iframe {
     justify-content: center;
   }
 }
+
+/* ==========================================================================
+   Comparison & FAQ Sections (GEO & UX)
+   ========================================================================== */
+
+.mf-comparison-section,
+.mf-faq-section {
+  padding: 64px 32px;
+  margin: 40px auto;
+  border-radius: 28px;
+  background: linear-gradient(180deg, #091526 0%, #0c1c33 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(2, 8, 23, 0.4);
+}
+
+.mf-hero--alternatives {
+  padding: calc(60px + var(--mf-header-offset)) 0 32px;
+}
+
+.mf-section-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 40px;
+}
+
+.mf-section-header h2 {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.mf-section-desc {
+  font-size: 1.1rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* Dark context overrides */
+.mf-hero .mf-section-header h2,
+.mf-comparison-section .mf-section-header h2,
+.mf-faq-section .mf-section-header h2 {
+  color: #ffffff;
+}
+
+.mf-hero .mf-section-desc,
+.mf-comparison-section .mf-section-desc,
+.mf-faq-section .mf-section-desc {
+  color: rgba(226, 232, 240, 0.9);
+}
+
+.mf-comparison-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.mf-comparison-card {
+  position: relative;
+  padding: 28px 24px;
+  border-radius: 20px;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.mf-comparison-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(99, 102, 241, 0.6);
+}
+
+.mf-comparison-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.22);
+  color: #a5b4fc;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.mf-comparison-card h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.mf-comparison-card p {
+  color: rgba(241, 245, 249, 0.88);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.mf-comparison-table-wrapper {
+  overflow-x: auto;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(15, 23, 42, 0.6);
+}
+
+.mf-comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.mf-comparison-table th,
+.mf-comparison-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.95rem;
+}
+
+.mf-comparison-table th {
+  background: rgba(30, 41, 59, 0.9);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.mf-comparison-table td {
+  color: rgba(241, 245, 249, 0.9);
+}
+
+.mf-comparison-table .mf-highlight-col {
+  background: rgba(99, 102, 241, 0.18);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: center;
+}
+
+.mf-comparison-table td:not(.mf-highlight-col) {
+  text-align: center;
+}
+
+.mf-comparison-table tr td:first-child,
+.mf-comparison-table tr th:first-child {
+  text-align: left;
+}
+
+.mf-check {
+  color: #34d399;
+  font-weight: 900;
+  font-size: 1.15rem;
+}
+
+.mf-cross {
+  color: #f87171;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+/* FAQ Grid */
+.mf-faq-grid {
+  display: grid;
+  gap: 16px;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.mf-faq-card {
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.mf-faq-card[open] {
+  border-color: rgba(99, 102, 241, 0.5);
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.mf-faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff !important;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.mf-faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.mf-faq-icon {
+  font-size: 1.4rem;
+  line-height: 1;
+  color: #a5b4fc;
+  transition: transform 0.2s ease;
+}
+
+.mf-faq-card[open] .mf-faq-icon {
+  transform: rotate(45deg);
+}
+
+.mf-faq-answer {
+  padding: 0 24px 20px;
+  color: rgba(241, 245, 249, 0.9) !important;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+

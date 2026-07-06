@@ -2,6 +2,7 @@ import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import Footer from "@/components/footer";
 import Platform from "@/components/platform";
+import Faq from "@/components/faq";
 import Script from "next/script";
 
 function splitFeature(copy: string) {
@@ -13,6 +14,11 @@ function splitFeature(copy: string) {
   };
 }
 
+type FaqItem = {
+  question: string;
+  answer: string;
+};
+
 export default async function Home() {
   const t = await getTranslations();
   const features = [
@@ -22,10 +28,12 @@ export default async function Home() {
     t("amazing.library"),
   ].map(splitFeature);
 
+  const faqItems = t.raw("faq.items") as FaqItem[];
+
   return (
     <main className="mf-home">
       <Script
-        id="mobifit-schema"
+        id="mobifit-schema-app"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -33,8 +41,7 @@ export default async function Home() {
             "@type": "MobileApplication",
             name: "MobiFit",
             url: "https://mobifit.app",
-            description:
-              "Fitness app that integrates offline workouts, exercise videos, group challenges, and AI-powered features. With functionalities similar to apps like Gymrats, MFit Personal, Nike Training Club, and Freeletics, it offers an all-in-one solution for gyms, personal trainers, and athletes. Includes gamification and reward systems to encourage goal achievement.",
+            description: t("metadata.description"),
             applicationCategory: [
               "HealthApplication",
               "FitnessApplication",
@@ -43,13 +50,13 @@ export default async function Home() {
             operatingSystem: "Android, iOS",
             isAccessibleForFree: true,
             featureList: [
-              "Offline workouts",
-              "Exercise videos",
-              "Group challenges",
-              "Gamification with rewards",
-              "Diet tools",
-              "AI-powered training tools",
+              "Offline workout tracking",
+              "HD exercise video library",
+              "AI personal trainer & diet generator",
+              "Group fitness challenges & leaderboards",
+              "Gamification & rewards",
             ],
+            keywords: t("metadata.keywords"),
             inLanguage: ["pt", "en", "es"],
             sameAs: [
               "https://play.google.com/store/apps/details?id=app.mobifit",
@@ -67,6 +74,24 @@ export default async function Home() {
               "Android Phone",
               "Android Tablet",
             ],
+          }),
+        }}
+      />
+      <Script
+        id="mobifit-schema-faq"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqItems.map((item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            })),
           }),
         }}
       />
@@ -177,6 +202,8 @@ export default async function Home() {
           </div>
         </div>
       </section>
+
+      <Faq />
 
       <Footer />
     </main>

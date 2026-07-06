@@ -1,4 +1,4 @@
-import { loadMessageBundle, resolveRequestLocale } from "@/src/i18n/locale";
+import { loadMessageBundle } from "@/src/i18n/locale";
 import { toAbsoluteUrl } from "@/src/site";
 
 type FAQQuestion = {
@@ -16,6 +16,8 @@ type ThirdPartyLink = {
   name: string;
   href: string;
 };
+
+const AI_FIXED_LOCALE = "en";
 
 const privacyLinks: ThirdPartyLink[] = [
   {
@@ -35,7 +37,7 @@ const privacyLinks: ThirdPartyLink[] = [
     href: "https://support.google.com/gemini/answer/13594961",
   },
   {
-    name: "CloudFlare R2",
+    name: "Cloudflare R2",
     href: "https://www.cloudflare.com/privacypolicy/",
   },
   {
@@ -65,15 +67,16 @@ function estimateMarkdownTokens(markdown: string) {
   return Math.max(1, Math.ceil(markdown.length / 4));
 }
 
-async function renderHomeMarkdown() {
-  const locale = await resolveRequestLocale();
-  const { baseMessages } = await loadMessageBundle(locale);
+export async function renderHomeMarkdown() {
+  const { baseMessages } = await loadMessageBundle(AI_FIXED_LOCALE);
+  const comparison = baseMessages.comparison;
+  const faq = baseMessages.faq;
 
   return [
     "---",
     `title: ${baseMessages.metadata.title}`,
     `url: ${toAbsoluteUrl("/")}`,
-    `lang: ${locale}`,
+    `lang: ${AI_FIXED_LOCALE}`,
     "---",
     "",
     `# ${baseMessages.banner.title}`,
@@ -84,25 +87,163 @@ async function renderHomeMarkdown() {
     "",
     baseMessages.banner.description,
     "",
-    "## Highlights",
+    "## Supported Languages",
     "",
+    "MobiFit is fully available in English, Portuguese (Português), and Spanish (Español).",
+    "",
+    "## Core Features & Highlights",
+    "",
+    `- ${baseMessages.amazing.logging}`,
+    `- ${baseMessages.amazing.tracking}`,
     `- ${baseMessages.amazing.challenges}`,
     `- ${baseMessages.amazing.offline}`,
     `- ${baseMessages.amazing.library}`,
     `- ${baseMessages.amazing.ai}`,
     `- ${baseMessages.amazing.privacy}`,
     "",
+    `## ${comparison.title}`,
+    "",
+    comparison.subtitle,
+    "",
+    `### ${comparison.hevyTitle}`,
+    comparison.hevyDesc,
+    "",
+    `### ${comparison.lyftaTitle}`,
+    comparison.lyftaDesc,
+    "",
+    `### ${comparison.gymratsTitle}`,
+    comparison.gymratsDesc,
+    "",
+    `## ${faq.title}`,
+    "",
+    ...faq.items.flatMap((item) => [`### ${item.question}`, "", item.answer, ""]),
     "## Public Resources",
     "",
-    `- Help: ${toAbsoluteUrl("/help")}`,
+    `- Help & Documentation: ${toAbsoluteUrl("/help")}`,
     `- Privacy Policy: ${toAbsoluteUrl("/privacy")}`,
     `- Account Deletion: ${toAbsoluteUrl("/account/delete-account")}`,
+    `- LLM Full Spec: ${toAbsoluteUrl("/llms-full.txt")}`,
+  ].join("\n");
+}
+
+export async function renderAlternativesMarkdown() {
+  const { baseMessages } = await loadMessageBundle(AI_FIXED_LOCALE);
+  const alternativesPage = baseMessages.alternativesPage;
+  const comparison = baseMessages.comparison;
+  const alternativesFaq = baseMessages.alternativesFaq;
+
+  return [
+    "---",
+    `title: ${alternativesPage.metadata.title}`,
+    `url: ${toAbsoluteUrl("/alternativas")}`,
+    `lang: ${AI_FIXED_LOCALE}`,
+    "---",
+    "",
+    `# ${alternativesPage.hero.title}`,
+    "",
+    alternativesPage.metadata.description,
+    "",
+    `## ${alternativesPage.whySwitch.title}`,
+    "",
+    alternativesPage.whySwitch.description,
+    "",
+    `## ${comparison.title}`,
+    "",
+    comparison.subtitle,
+    "",
+    `### ${comparison.hevyTitle}`,
+    comparison.hevyDesc,
+    "",
+    `### ${comparison.lyftaTitle}`,
+    comparison.lyftaDesc,
+    "",
+    `### ${comparison.gymratsTitle}`,
+    comparison.gymratsDesc,
+    "",
+    "## Feature Comparison Table",
+    "",
+    `| Feature | MobiFit | Hevy | Lyfta | Gymrats |`,
+    `|---------|---------|------|-------|---------|`,
+    `| ${comparison.featuresTable.workoutLogging} | ✅ | ✅ | ✅ | ❌ |`,
+    `| ${comparison.featuresTable.exerciseLibrary} | ✅ | ❌ | ✅ | ❌ |`,
+    `| ${comparison.featuresTable.aiCoach} | ✅ | ❌ | ❌ | ❌ |`,
+    `| ${comparison.featuresTable.groupChallenges} | ✅ | ❌ | ❌ | ✅ |`,
+    `| ${comparison.featuresTable.noLoginRequired} | ✅ | ❌ | ❌ | ❌ |`,
+    "",
+    `## ${alternativesFaq.title}`,
+    "",
+    ...alternativesFaq.items.flatMap((item) => [`### ${item.question}`, "", item.answer, ""]),
+    "## Download",
+    "",
+    `- Google Play: https://play.google.com/store/apps/details?id=app.mobifit`,
+    `- App Store: https://apps.apple.com/us/app/mobifit-start/id6737747199`,
+  ].join("\n");
+}
+
+export async function renderLlmsTxt() {
+  const { baseMessages } = await loadMessageBundle(AI_FIXED_LOCALE);
+  const comparison = baseMessages.comparison;
+
+  return [
+    `# ${baseMessages.metadata.title}`,
+    "",
+    `> ${baseMessages.metadata.description}`,
+    "",
+    "## Supported Languages",
+    "",
+    "MobiFit supports English, Portuguese (Português), and Spanish (Español) natively across all mobile app interfaces, workout plans, and AI tools.",
+    "",
+    "## Core Capabilities",
+    "",
+    "- **Workout Logging & Set Tracking**: Log sets, weights, reps, and rest timers easily.",
+    "- **Progress Tracking**: Track strength gains, volume charts, and history offline.",
+    "- **Gym Motivation & Challenges**: Group leaderboards, streak tracking, and daily check-in goals.",
+    `- **Offline Workout Log**: ${baseMessages.amazing.offline}`,
+    `- **Exercise Library with HD Videos**: ${baseMessages.amazing.library}`,
+    `- **AI Personal Trainer & Diet Generator**: ${baseMessages.amazing.ai}`,
+    `- **Privacy & Control**: ${baseMessages.amazing.privacy}`,
+    "",
+    "## Competitor & App Comparisons",
+    "",
+    `- **Hevy Alternative**: ${comparison.hevyDesc}`,
+    `- **Lyfta Alternative**: ${comparison.lyftaDesc}`,
+    `- **Gymrats Alternative**: ${comparison.gymratsDesc}`,
+    "",
+    "## Primary Documentation & Links",
+    "",
+    `- [MobiFit Home](${toAbsoluteUrl("/")}): Main application overview`,
+    `- [Alternatives & Comparisons](${toAbsoluteUrl("/alternativas")}): Compare MobiFit with Hevy, Lyfta, Gymrats, Strong, and Fitbod`,
+    `- [Help & FAQ](${toAbsoluteUrl("/help")}): Frequently asked questions and usage guides`,
+    `- [Full LLM Specification](${toAbsoluteUrl("/llms-full.txt")}): Complete documentation file for AI models`,
+    `- [Privacy Policy](${toAbsoluteUrl("/privacy")}): Data handling and privacy policies`,
+  ].join("\n");
+}
+
+export async function renderLlmsFullTxt() {
+  const homeMd = await renderHomeMarkdown();
+  const alternativesMd = await renderAlternativesMarkdown();
+  const helpMd = await renderHelpMarkdown();
+  const privacyMd = await renderPrivacyMarkdown();
+
+  return [
+    homeMd,
+    "",
+    "---",
+    "",
+    alternativesMd,
+    "",
+    "---",
+    "",
+    helpMd,
+    "",
+    "---",
+    "",
+    privacyMd,
   ].join("\n");
 }
 
 async function renderHelpMarkdown() {
-  const locale = await resolveRequestLocale();
-  const { helpMessages } = await loadMessageBundle(locale);
+  const { helpMessages } = await loadMessageBundle(AI_FIXED_LOCALE);
   const sections = helpMessages.sections as Record<string, HelpSection>;
 
   const content = helpSectionOrder.flatMap((sectionKey) => {
@@ -133,7 +274,7 @@ async function renderHelpMarkdown() {
     "---",
     `title: ${helpMessages.title}`,
     `url: ${toAbsoluteUrl("/help")}`,
-    `lang: ${locale}`,
+    `lang: ${AI_FIXED_LOCALE}`,
     "---",
     "",
     `# ${helpMessages.header.title}`,
@@ -145,15 +286,14 @@ async function renderHelpMarkdown() {
 }
 
 async function renderPrivacyMarkdown() {
-  const locale = await resolveRequestLocale();
-  const { privacyMessages } = await loadMessageBundle(locale);
+  const { privacyMessages } = await loadMessageBundle(AI_FIXED_LOCALE);
   const sections = privacyMessages.sections;
 
   return [
     "---",
     `title: ${privacyMessages.title}`,
     `url: ${toAbsoluteUrl("/privacy")}`,
-    `lang: ${locale}`,
+    `lang: ${AI_FIXED_LOCALE}`,
     "---",
     "",
     `# ${privacyMessages.header.title}`,
@@ -220,13 +360,13 @@ function renderDeleteAccountMarkdown() {
 function renderUpdatePasswordMarkdown() {
   return [
     "---",
-    "title: Trocar Senha",
+    "title: Change Password",
     `url: ${toAbsoluteUrl("/account/update-password")}`,
     "---",
     "",
-    "# Trocar Senha",
+    "# Change Password",
     "",
-    "Você deve acessar esse link em um dispositivo com o MobiFit instalado.",
+    "You must access this link on a device with MobiFit installed.",
   ].join("\n");
 }
 
@@ -234,6 +374,8 @@ export async function renderMarkdownForPath(pathname: string) {
   switch (pathname) {
     case "/":
       return renderHomeMarkdown();
+    case "/alternativas":
+      return renderAlternativesMarkdown();
     case "/help":
       return renderHelpMarkdown();
     case "/privacy":

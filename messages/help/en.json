@@ -81,7 +81,8 @@
           "answer": "Goals are personal and have a duration you define. Check-ins are recorded when you mark a workout as completed or manually in the \"Goals\" menu.",
           "video": "https://www.youtube.com/watch?v=zZfLNI8RsqY"
         }
-      ]
+      ],
+      "questions[0]": {}
     },
     "groups": {
       "title": "Groups",

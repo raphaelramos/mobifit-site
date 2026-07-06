@@ -1,23 +1,117 @@
 {
   "metadata": {
-    "title": "MobiFit - Workout tracking, challenges and AI",
-    "description": "Track your workouts, stay motivated with challenges and use AI agents to improve your routine."
+    "title": "MobiFit - Workout Logger, Progress Tracker & Gym Motivation App",
+    "description": "MobiFit is the ultimate app to log your sets, weights, and reps, track your workout progress, and stay motivated at the gym. Works 100% offline with HD exercise videos, group challenges, and AI personal trainer agents. The top alternative to Hevy, Lyfta, and Gymrats.",
+    "keywords": "workout logger, track workouts, gym motivation app, log sets and weights, workout tracker, weightlifting log, gym consistency, Hevy alternative, Lyfta alternative, Gymrats alternative, AI personal trainer, offline fitness tracker"
   },
   "banner": {
-    "title": "Transform your workouts with MobiFit!",
-    "description": "Organize your routine, follow your progress, rely on AI agents for guidance and use challenges to stay motivated."
+    "title": "Transform your workouts & stay motivated with MobiFit!",
+    "description": "Logging your sets, weights, and reps has never been easier. Track your progress offline, rely on AI agents for customized routines, and join group challenges to stay consistently motivated."
   },
   "amazing": {
     "title": "Discover the power of MobiFit",
-    "challenges": "Motivational challenges: join solo or group challenges, track rankings and use goals to stay engaged with your training.",
-    "offline": "Offline tracking: your workout library and training plans stay available even when your internet connection is unstable.",
+    "logging": "Set & weight logging: log weight, reps, and rest times easily, building a detailed history of your weightlifting progress.",
+    "tracking": "Progress tracking: track strength gains, workout history, and training routines with clear, functional charts.",
+    "challenges": "Motivational challenges: join solo or group challenges, track live leaderboards, and use daily goals to keep your gym momentum going strong.",
+    "offline": "Offline tracking: your workout library and training plans stay fully available even without internet connection.",
     "library": "Exercise library: find real videos from professionals, along with images and clear guidance to follow each movement with confidence.",
-    "ai": "AI agents: create your personalized workout and diet, adjust your routine and get help for your goals.",
+    "ai": "AI agents: create your personalized workout and diet, adjust your routine and get guidance tailored to your goals.",
     "privacy": "Sign-in is optional for most features outside groups, and you can delete your data directly in the app whenever you want."
+  },
+  "alternativesPage": {
+    "metadata": {
+      "title": "Best Alternatives to Hevy, Lyfta & Gymrats - MobiFit Workout App",
+      "description": "Discover why MobiFit is the ultimate alternative to Hevy, Lyfta, and Gymrats. Combines offline set & weight logging, progress tracking, HD video exercise guides, AI personal trainer agents, and motivational group challenges.",
+      "keywords": "Hevy alternative, Lyfta alternative, Gymrats alternative, Strong app alternative, Fitbod alternative, workout tracker comparison, AI gym app"
+    },
+    "hero": {
+      "eyebrow": "App Comparison & Alternatives Guide",
+      "title": "Looking for the best way to log workouts, track weights, and stay motivated?",
+      "description": "MobiFit brings together the heavy-duty set logging of Hevy, the clean interface of Lyfta, and the social motivation of Gymrats — with powerful offline support and built-in AI personal trainer agents."
+    },
+    "whySwitch": {
+      "title": "Why Athletes & Gym-goers are Switching to MobiFit",
+      "description": "Instead of needing one app to log sets, another for exercise form videos, and another for group challenges, MobiFit provides everything in one seamless flow."
+    }
+  },
+  "comparison": {
+    "title": "MobiFit vs. Popular Workout Apps",
+    "subtitle": "See how MobiFit compares to top fitness loggers and social apps.",
+    "hevyTitle": "MobiFit vs. Hevy",
+    "hevyDesc": "While Hevy excels at set logging, MobiFit goes further by adding AI personal trainer agents, custom diet generation, and motivational group challenges with live leaderboards.",
+    "lyftaTitle": "MobiFit vs. Lyfta",
+    "lyftaDesc": "Unlike Lyfta, MobiFit operates 100% offline with professional exercise video guides, custom goal check-ins, and built-in AI workout creation.",
+    "gymratsTitle": "MobiFit vs. Gymrats",
+    "gymratsDesc": "Gymrats focuses mainly on social sharing. MobiFit combines group fitness challenges and leaderboards with heavy-duty offline workout tracking and AI exercise coaching.",
+    "featuresTable": {
+      "feature": "Feature",
+      "mobifit": "MobiFit",
+      "hevy": "Hevy",
+      "lyfta": "Lyfta",
+      "gymrats": "Gymrats",
+      "workoutLogging": "Offline Workout Logging & Weight History",
+      "exerciseLibrary": "Professional Video Exercise Library",
+      "aiCoach": "AI Personal Trainer & Diet Generator",
+      "groupChallenges": "Group Challenges for Workout Motivation",
+      "noLoginRequired": "Optional Sign-in & Privacy First"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about MobiFit, logging workouts, and gym motivation.",
+    "items": [
+      {
+        "question": "What is the best app to log workouts, track weights, and stay motivated at the gym?",
+        "answer": "MobiFit is specifically built for this: easily log your sets, weights, and reps offline, track your strength progress over time, and keep your motivation high with social group challenges, goal check-ins, and AI personal trainer guidance."
+      },
+      {
+        "question": "What makes MobiFit an all-in-one gym solution?",
+        "answer": "MobiFit brings together offline weightlifting tracking, professional exercise video guides, group motivation challenges, and AI personal trainer agents in one unified app."
+      },
+      {
+        "question": "How is MobiFit a great alternative to Hevy, Lyfta, or Gymrats?",
+        "answer": "MobiFit combines the precise workout logging of apps like Hevy and Lyfta with the social motivation of Gymrats, plus adds AI agents to automatically generate custom routines and diet recommendations."
+      },
+      {
+        "question": "Can I use MobiFit without an internet connection at the gym?",
+        "answer": "Yes, MobiFit stores your workouts, exercise library, and weight history locally on your device so you can log workouts offline anywhere."
+      },
+      {
+        "question": "How do group challenges and motivation work in MobiFit?",
+        "answer": "You can create or join group challenges with friends or gym partners, track real-time leaderboards, complete check-ins, and keep each other consistently motivated."
+      }
+    ]
+  },
+  "alternativesFaq": {
+    "title": "Questions About Alternatives",
+    "subtitle": "Comparing MobiFit with Hevy, Lyfta, Gymrats, and other workout apps.",
+    "items": [
+      {
+        "question": "Is MobiFit free compared to Hevy Pro?",
+        "answer": "Yes. MobiFit offers complete set and weight logging, a video exercise library, and offline tracking at no cost for core features, without requiring a subscription. Hevy requires a Pro subscription to unlock unlimited workout history and advanced features."
+      },
+      {
+        "question": "What is the main difference between MobiFit and Lyfta?",
+        "answer": "Lyfta focuses mainly on exercise execution videos but lacks AI agents to create workout plans or group challenges. MobiFit combines a professional video library, AI-powered workout and diet generation, and motivational group challenges in a single app."
+      },
+      {
+        "question": "Does MobiFit replace Gymrats for group challenges?",
+        "answer": "Yes. MobiFit includes real-time group leaderboards, daily check-ins, and goal tracking — just like Gymrats — but also adds complete offline workout logging and an AI personal trainer, features Gymrats does not offer."
+      },
+      {
+        "question": "How does MobiFit compare to the Strong App?",
+        "answer": "Strong App focuses on powerlifting and set logging without social challenges or AI. MobiFit is more comprehensive: in addition to weight tracking, it includes AI agents to personalize workouts and diets, group challenges, and a professional exercise video library."
+      },
+      {
+        "question": "Which workout app works best without internet at the gym?",
+        "answer": "MobiFit is built to work 100% offline. All your workouts, weight history, and the exercise video library are stored locally on your device — no internet connection needed to log sets or watch exercise videos."
+      }
+    ]
   },
   "footer": {
     "title": "Get Started Now",
     "home": "Home",
+    "alternatives": "Alternatives",
     "help": "Help",
     "instagram": "Instagram",
     "privacy": "Privacy"
@@ -26,10 +120,10 @@
     "language": "Language"
   },
   "home": {
-    "eyebrow": "Workout tracking, AI agents and challenges in one app",
-    "featureTitle": "Built for people who want to train better and stay consistent",
-    "featureDescription": "MobiFit helps you track workouts, follow your progress and keep momentum with practical tools for everyday training.",
-    "showcaseTitle": "Everything you need to manage your training routine in one place",
+    "eyebrow": "Workout tracking, weight logging, AI agents and motivation in one app",
+    "featureTitle": "Built for people who want to log workouts, track gains and stay motivated",
+    "featureDescription": "MobiFit helps you log workouts, follow your progress and keep momentum with practical tools for everyday training.",
+    "showcaseTitle": "Everything you need to log your routine and stay motivated in one place",
     "showcaseDescription": "From planning to execution, the app brings together workouts, progress, motivation and AI support in one flow.",
     "privacyTitle": "Privacy and control"
   },

@@ -1,36 +1,130 @@
 {
   "metadata": {
-    "title": "MobiFit - Seguimiento de entrenamientos, desafíos e IA",
-    "description": "Sigue tus entrenamientos, mantén la motivación con desafíos y usa agentes de IA para mejorar tu rutina."
+    "title": "MobiFit - App para Anotar Entrenamientos, Registrar Pesos y Motivación",
+    "description": "MobiFit es la aplicación completa para anotar tus series, pesos y repeticiones, seguir el progreso de tus entrenamientos y mantener la motivación en el gimnasio. Funciona 100% sin conexión con videos de ejercicios, desafíos grupales y entrenadores personales de IA. La mejor alternativa a Hevy, Lyfta y Gymrats.",
+    "keywords": "anotar entrenamientos, registrar pesos, seguimiento de entrenamiento, motivación gimnasio, app de pesas, ficha de gimnasio, alternativa a Hevy, alternativa a Lyfta, alternativa a Gymrats, entrenador personal IA, desafíos fitness, entrenar sin internet"
   },
   "banner": {
-    "title": "Transforma tus entrenamientos con MobiFit!",
-    "description": "Organiza tu rutina, acompaña tu progreso, usa agentes de IA para resolver dudas y aprovecha los desafíos para mantener la motivación."
+    "title": "Transforma tus entrenamientos y mantén la motivación con MobiFit!",
+    "description": "Anotar tus series, pesos y repeticiones nunca fue tan fácil. Sigue tu progreso sin conexión, usa agentes de IA para crear rutinas y dietas y aprovecha los desafíos grupales para mantener la constancia."
   },
   "amazing": {
     "title": "Descubre el poder de MobiFit",
-    "challenges": "Desafíos para motivarte: participa en desafíos individuales o grupales, sigue rankings y usa metas para mantener el foco.",
-    "offline": "Seguimiento incluso sin conexión: tu biblioteca de ejercicios y tus entrenamientos siguen disponibles aunque falle internet.",
-    "library": "Biblioteca de ejercicios: encuentra videos reales de profesionales, además de imágenes e instrucciones claras para seguir cada ejercicio con más seguridad.",
-    "ai": "Agentes de IA: crea tu entrenamiento y dieta personalizados, ajusta tu rutina y recibe ayuda para tus objetivos.",
+    "logging": "Anotación de series y cargas: anota peso, repeticiones y descansos fácilmente, creando un historial preciso de tu progreso en el gimnasio.",
+    "tracking": "Seguimiento de progreso: sigue la evolución de tus cargas y rutinas con informes claros y funcionales.",
+    "challenges": "Desafíos para motivarte: participa en desafíos individuales o grupales, sigue clasificaciones en directo y usa metas para mantener la motivación y no abandonar el gimnasio.",
+    "offline": "Seguimiento sin conexión: tu biblioteca de ejercicios y entrenamientos siguen 100% disponibles aunque falle la conexión del gimnasio.",
+    "library": "Biblioteca de ejercicios: encuentra videos reales de profesionales, además de imágenes e instrucciones claras para seguir cada movimiento con seguridad.",
+    "ai": "Agentes de IA: crea tu entrenamiento y dieta personalizados, ajusta tu rutina y recibe ayuda adaptada a tus objetivos.",
     "privacy": "Iniciar sesión es opcional en la mayoría de funciones fuera de grupos, y puedes eliminar tus datos directamente desde la app cuando quieras."
+  },
+  "alternativesPage": {
+    "metadata": {
+      "title": "Las Mejores Alternativas a Hevy, Lyfta y Gymrats - App MobiFit",
+      "description": "Descubre por qué MobiFit es la alternativa ideal a Hevy, Lyfta y Gymrats. Combina anotación de series sin internet, seguimiento de pesos, biblioteca de videos explicativos, entrenador personal con IA y desafíos grupales.",
+      "keywords": "alternativa a Hevy, alternativa a Lyfta, alternativa a Gymrats, alternativa a Strong app, alternativa a Fitbod, mejor app para anotar entrenamientos, registrar pesos, app de entrenamiento con IA"
+    },
+    "hero": {
+      "eyebrow": "Guía Comparativa de Aplicaciones",
+      "title": "¿Buscas la mejor forma de anotar entrenamientos, registrar pesos y mantener la motivación?",
+      "description": "MobiFit une la facilidad de registro de series de Hevy, la interfaz limpia de Lyfta y la motivación social de Gymrats — con soporte sin conexión completo y entrenadores personales de Inteligencia Artificial."
+    },
+    "whySwitch": {
+      "title": "¿Por qué los deportistas están cambiando a MobiFit?",
+      "description": "En lugar de necesitar una app para anotar series, otra para ver videos de técnica y otra para competir con amigos, MobiFit reúne todo en una sola experiencia fluida."
+    }
+  },
+  "comparison": {
+    "title": "MobiFit vs. Otras Apps de Entrenamiento",
+    "subtitle": "Descubre cómo se compara MobiFit con las principales aplicaciones del mercado.",
+    "hevyTitle": "MobiFit vs. Hevy",
+    "hevyDesc": "Mientras que Hevy se enfoca solo en registrar series, MobiFit va más allá ofreciendo agentes de IA para crear entrenamientos y dietas personalizadas, junto con desafíos en grupo para mantener la constancia.",
+    "lyftaTitle": "MobiFit vs. Lyfta",
+    "lyftaDesc": "A diferencia de Lyfta, MobiFit funciona al 100% sin conexión con videos guías profesionales, seguimiento de metas y generación de rutinas mediante IA.",
+    "gymratsTitle": "MobiFit vs. Gymrats",
+    "gymratsDesc": "Gymrats se centra en la parte social. MobiFit une los desafíos y rankings grupales con un potente registro de entrenamientos sin internet y asistencia con IA.",
+    "featuresTable": {
+      "feature": "Características",
+      "mobifit": "MobiFit",
+      "hevy": "Hevy",
+      "lyfta": "Lyfta",
+      "gymrats": "Gymrats",
+      "workoutLogging": "Anotación de Series, Pesos e Historial Offline",
+      "exerciseLibrary": "Biblioteca de Ejercicios en Video Profesional",
+      "aiCoach": "Entrenador Personal y Generador de Dieta con IA",
+      "groupChallenges": "Desafíos Grupales para Mantener la Motivación",
+      "noLoginRequired": "Inicio de Sesión Opcional y Privacidad Primero"
+    }
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber sobre MobiFit, anotación de entrenamientos y motivación.",
+    "items": [
+      {
+        "question": "¿Cuál es la mejor app para anotar entrenamientos, registrar pesos y mantener la motivación?",
+        "answer": "MobiFit fue diseñada exactamente para eso: permite anotar fácilmente tus series, pesos y repeticiones (incluso sin conexión), seguir tu progreso en el gimnasio y mantener la motivación con desafíos grupales, metas diarias y agentes de IA."
+      },
+      {
+        "question": "¿Qué hace a MobiFit una solución completa para entrenar?",
+        "answer": "MobiFit integra registro de series sin conexión, videos explicativos profesionales, desafíos motivacionales en grupo y agentes de IA para personalizar entrenamientos y nutrición."
+      },
+      {
+        "question": "¿Por qué MobiFit es una gran alternativa a Hevy, Lyfta o Gymrats?",
+        "answer": "MobiFit combina la precisión de registro de Hevy y Lyfta con la motivación social de Gymrats, añadiendo agentes de IA para personalizar entrenamientos y nutrición."
+      },
+      {
+        "question": "¿Puedo usar MobiFit sin conexión a internet en el gimnasio?",
+        "answer": "¡Sí! MobiFit guarda tus rutinas, historial de cargas y biblioteca de ejercicios localmente en tu dispositivo para registrar entrenamientos sin conexión en cualquier lugar."
+      },
+      {
+        "question": "¿Cómo funcionan los desafíos en grupo para mantener la motivación?",
+        "answer": "Puedes unirte o crear grupos con amigos, competir en clasificaciones en tiempo real, realizar check-ins diarios y mantener la constancia en el gimnasio."
+      }
+    ]
+  },
+  "alternativesFaq": {
+    "title": "Preguntas sobre Alternativas",
+    "subtitle": "Comparando MobiFit con Hevy, Lyfta, Gymrats y otras apps de entrenamiento.",
+    "items": [
+      {
+        "question": "¿MobiFit es gratuito comparado con Hevy Pro?",
+        "answer": "Sí. MobiFit ofrece el registro completo de series y pesos, biblioteca de videos y seguimiento sin conexión gratuitamente para las funciones principales, sin requerir suscripción. Hevy exige la suscripción Pro para desbloquear historial ilimitado y funciones avanzadas."
+      },
+      {
+        "question": "¿Cuál es la principal diferencia entre MobiFit y Lyfta?",
+        "answer": "Lyfta se centra en videos de ejecución de ejercicios, pero carece de agentes de IA para crear planes de entrenamiento o desafíos grupales. MobiFit combina biblioteca de videos profesionales, generación de rutinas y dietas con IA y desafíos motivacionales en una sola app."
+      },
+      {
+        "question": "¿MobiFit reemplaza a Gymrats para desafíos en grupo?",
+        "answer": "Sí. MobiFit incluye clasificaciones grupales en tiempo real, check-ins diarios y seguimiento de metas, igual que Gymrats, pero también añade registro completo de entrenamientos sin conexión y un entrenador personal con IA, funciones que Gymrats no tiene."
+      },
+      {
+        "question": "¿Cómo se compara MobiFit con Strong App?",
+        "answer": "Strong App se enfoca en powerlifting y registro de series sin desafíos sociales ni IA. MobiFit es más completo: además del registro de pesos, incluye agentes de IA para personalizar entrenamientos y dietas, desafíos grupales y biblioteca de videos de ejercicios."
+      },
+      {
+        "question": "¿Qué app de entrenamiento funciona mejor sin internet en el gimnasio?",
+        "answer": "MobiFit fue diseñada para funcionar 100% sin conexión. Todos tus entrenamientos, historial de pesos y la biblioteca de ejercicios se guardan localmente en el dispositivo, sin necesitar internet para registrar series ni ver videos."
+      }
+    ]
   },
   "footer": {
     "title": "Comienza Ahora",
     "home": "Inicio",
+    "alternatives": "Alternativas",
     "help": "Ayuda",
     "instagram": "Instagram",
     "privacy": "Privacidad"
   },
   "common": {
-    "language": "Idioma"
+    "language": "Language"
   },
   "home": {
-    "eyebrow": "Seguimiento de entrenamientos, agentes de IA y desafíos en una sola app",
-    "featureTitle": "Pensada para quienes quieren entrenar mejor y mantener la constancia",
-    "featureDescription": "MobiFit te ayuda a seguir entrenamientos, ver tu progreso y mantener el ritmo con herramientas prácticas para el día a día.",
-    "showcaseTitle": "Todo para gestionar tu rutina de entrenamiento en un solo lugar",
-    "showcaseDescription": "Desde la planificación hasta la ejecución, la app reúne entrenamientos, progreso, motivación y apoyo con IA en un solo flujo.",
+    "eyebrow": "Anotación de entrenamientos, registro de pesos, motivación e IA en una sola app",
+    "featureTitle": "Pensada para quienes quieren anotar entrenamientos, ver su progreso y mantener la constancia",
+    "featureDescription": "MobiFit te ayuda a registrar series y cargas, ver tu progreso y mantener el ritmo con herramientas prácticas para el día a día.",
+    "showcaseTitle": "Todo para registrar tu rutina de entrenamiento y mantener la motivación en un solo lugar",
+    "showcaseDescription": "Desde la planificación hasta la anotación de pesos, la app reúne entrenamientos, progreso, motivación y apoyo con IA en un solo flujo.",
     "privacyTitle": "Privacidad y control"
   },
   "join": {
