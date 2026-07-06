@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "MobiFit - Workout Logger, Progress Tracker & Gym Motivation App",
-    "description": "MobiFit is the ultimate app to log your sets, weights, and reps, track your workout progress, and stay motivated at the gym. Works 100% offline with HD exercise videos, group challenges, and AI personal trainer agents. The top alternative to Hevy, Lyfta, and Gymrats.",
+    "description": "MobiFit is the ultimate app to log your sets, weights, and reps, track your workout progress, and stay motivated at the gym. Works workouts offline, with HD exercise videos, group challenges, and AI personal trainer agents. The top alternative to Hevy, Lyfta, and Gymrats.",
     "keywords": "workout logger, track workouts, gym motivation app, log sets and weights, workout tracker, weightlifting log, gym consistency, Hevy alternative, Lyfta alternative, Gymrats alternative, AI personal trainer, offline fitness tracker"
   },
   "banner": {
@@ -20,14 +20,14 @@
   },
   "alternativesPage": {
     "metadata": {
-      "title": "Best Alternatives to Hevy, Lyfta & Gymrats - MobiFit Workout App",
+      "title": "Best Alternatives to Hevy, Lyfta & Gymrats: MobiFit Workout App",
       "description": "Discover why MobiFit is the ultimate alternative to Hevy, Lyfta, and Gymrats. Combines offline set & weight logging, progress tracking, HD video exercise guides, AI personal trainer agents, and motivational group challenges.",
       "keywords": "Hevy alternative, Lyfta alternative, Gymrats alternative, Strong app alternative, Fitbod alternative, workout tracker comparison, AI gym app"
     },
     "hero": {
       "eyebrow": "App Comparison & Alternatives Guide",
       "title": "Looking for the best way to log workouts, track weights, and stay motivated?",
-      "description": "MobiFit brings together the heavy-duty set logging of Hevy, the clean interface of Lyfta, and the social motivation of Gymrats — with powerful offline support and built-in AI personal trainer agents."
+      "description": "MobiFit brings together the heavy-duty set logging of Hevy, the clean interface of Lyfta, and the social motivation of Gymrats, with powerful offline support and built-in AI personal trainer agents."
     },
     "whySwitch": {
       "title": "Why Athletes & Gym-goers are Switching to MobiFit",
@@ -40,7 +40,7 @@
     "hevyTitle": "MobiFit vs. Hevy",
     "hevyDesc": "While Hevy excels at set logging, MobiFit goes further by adding AI personal trainer agents, custom diet generation, and motivational group challenges with live leaderboards.",
     "lyftaTitle": "MobiFit vs. Lyfta",
-    "lyftaDesc": "Unlike Lyfta, MobiFit operates 100% offline with professional exercise video guides, custom goal check-ins, and built-in AI workout creation.",
+    "lyftaDesc": "Unlike Lyfta, MobiFit operates workouts offline with professional exercise video guides, custom goal check-ins, and built-in AI workout creation.",
     "gymratsTitle": "MobiFit vs. Gymrats",
     "gymratsDesc": "Gymrats focuses mainly on social sharing. MobiFit combines group fitness challenges and leaderboards with heavy-duty offline workout tracking and AI exercise coaching.",
     "featuresTable": {
@@ -96,7 +96,7 @@
       },
       {
         "question": "Does MobiFit replace Gymrats for group challenges?",
-        "answer": "Yes. MobiFit includes real-time group leaderboards, daily check-ins, and goal tracking — just like Gymrats — but also adds complete offline workout logging and an AI personal trainer, features Gymrats does not offer."
+        "answer": "Yes. MobiFit has group challenges with real-time rankings, daily check-ins, and goals, just like Gymrats, but it also offers complete offline load tracking and an AI personal trainer. It also allows free check-ins in multiple groups at the same time, features that Gymrats does not have."
       },
       {
         "question": "How does MobiFit compare to the Strong App?",
@@ -104,7 +104,7 @@
       },
       {
         "question": "Which workout app works best without internet at the gym?",
-        "answer": "MobiFit is built to work 100% offline. All your workouts, weight history, and the exercise video library are stored locally on your device — no internet connection needed to log sets or watch exercise videos."
+        "answer": "MobiFit is built to work workouts offline. All your workouts, weight history, and the exercise video library are stored locally on your device, no internet connection needed to log sets or watch exercise videos."
       }
     ]
   },

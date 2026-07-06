@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "MobiFit - App para Anotar Treinos, Rastrear Evolução e Manter a Motivação",
-    "description": "O MobiFit é o aplicativo completo para anotar suas séries e cargas, rastrear a evolução dos seus treinos e manter a motivação na academia. Funciona 100% offline com vídeos de exercícios, desafios em grupo e personal trainer com IA. A principal alternativa ao Hevy, Lyfta e Gymrats.",
+    "description": "O MobiFit é o aplicativo completo para anotar suas séries e cargas, rastrear a evolução dos seus treinos e manter a motivação na academia. Funciona com treinos offline, vídeos de exercícios, desafios em grupo e personal trainer com IA. A principal alternativa ao Hevy, Lyfta e Gymrats.",
     "keywords": "anotar treinos, rastrear treino, motivação para treinar, registrar cargas, aplicativo musculação, ficha de treino, acompanhamento de academia, alternativa ao Hevy, alternativa ao Lyfta, alternativa ao Gymrats, personal trainer IA, desafios fitness, treino offline"
   },
   "banner": {
@@ -27,11 +27,11 @@
     "hero": {
       "eyebrow": "Guia Comparativo de Aplicativos",
       "title": "Procurando a melhor forma de anotar treinos, rastrear cargas e ter motivação?",
-      "description": "O MobiFit combina a facilidade de anotação de cargas do Hevy, a interface limpa do Lyfta e a motivação em comunidade do Gymrats — com suporte offline completo e agentes de Inteligência Artificial para treino e dieta."
+      "description": "O MobiFit combina a facilidade de anotação de cargas do Hevy, a interface limpa do Lyfta e a motivação em comunidade do Gymrats, com suporte offline e agentes de Inteligência Artificial para treino e dieta."
     },
     "whySwitch": {
       "title": "Por que atletas e alunos estão migrando para o MobiFit?",
-      "description": "Em vez de precisar de um app para anotar séries, outro para ver execução de exercícios e outro para desafios com amigos, o MobiFit reúne tudo em uma única experiência fluida e sem mensalidades abusivas."
+      "description": "Em vez de precisar de um app para anotar séries, outro para ver execução de exercícios e outro para desafios com amigos, o MobiFit reúne tudo em uma única experiência fluida."
     }
   },
   "comparison": {
@@ -40,9 +40,9 @@
     "hevyTitle": "MobiFit vs. Hevy",
     "hevyDesc": "Enquanto o Hevy é focado em registro de séries, o MobiFit oferece agentes de IA para criar treinos e dietas personalizadas, além de desafios em grupo com ranking para manter sua consistência.",
     "lyftaTitle": "MobiFit vs. Lyfta",
-    "lyftaDesc": "Diferente do Lyfta, o MobiFit funciona de forma 100% offline com vídeos explicativos gravados por profissionais, check-ins de metas e IA integrada para adaptar sua rotina.",
+    "lyftaDesc": "Diferente do Lyfta, o MobiFit funciona de forma com treinos offline com vídeos explicativos gravados por profissionais, check-ins de metas e IA integrada para adaptar sua rotina.",
     "gymratsTitle": "MobiFit vs. Gymrats",
-    "gymratsDesc": "O Gymrats é focado principalmente em redes sociais. O MobiFit combina a motivação dos desafios em grupo e rankings com ferramentas avançadas de registro de treinos offline e suporte de IA.",
+    "gymratsDesc": "O Gymrats é focado principalmente em redes sociais. O MobiFit combina a motivação dos desafios em grupo e rankings com ferramentas avançadas de registro de  com treinos offline e suporte de IA.",
     "featuresTable": {
       "feature": "Funcionalidade",
       "mobifit": "MobiFit",
@@ -74,7 +74,7 @@
       },
       {
         "question": "Posso usar o MobiFit sem conexão de internet na academia?",
-        "answer": "Sim! O MobiFit salva seus treinos, histórico de cargas e biblioteca de exercícios localmente no seu aparelho, permitindo registrar e rastrear seus treinos offline em qualquer lugar."
+        "answer": "Sim! O MobiFit salva seus treinos, histórico de cargas e biblioteca de exercícios localmente no seu aparelho, permitindo registrar e rastrear seus  com treinos offline em qualquer lugar."
       },
       {
         "question": "Como funcionam os desafios em grupo para manter a motivação?",
@@ -96,7 +96,7 @@
       },
       {
         "question": "O MobiFit substitui o Gymrats para desafios em grupo?",
-        "answer": "Sim. O MobiFit tem desafios em grupo com ranking em tempo real, check-ins diários e metas — igual ao Gymrats — mas também oferece registro completo de cargas offline e personal trainer com IA, funcionalidades que o Gymrats não possui."
+        "answer": "Sim. O MobiFit tem desafios em grupo com ranking em tempo real, check-ins diários e metas, igual ao Gymrats, mas também oferece registro completo de cargas offline e personal trainer com IA. Também permite check-in em vários grupos ao mesmo tempo gratuitamente. Funcionalidades que o Gymrats não possui."
       },
       {
         "question": "Como o MobiFit se compara ao Strong App?",
@@ -104,7 +104,7 @@
       },
       {
         "question": "Qual app de treino funciona melhor sem internet na academia?",
-        "answer": "O MobiFit foi projetado para funcionar 100% offline. Todos os seus treinos, histórico de cargas e a biblioteca de exercícios ficam salvos localmente no dispositivo, sem depender de conexão para registrar séries ou assistir vídeos de execução."
+        "answer": "O MobiFit foi projetado para funcionar com treinos offline. Todos os seus treinos, histórico de cargas e a biblioteca de exercícios ficam salvos localmente no dispositivo, sem depender de conexão para registrar séries ou assistir vídeos de execução."
       }
     ]
   },

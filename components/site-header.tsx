@@ -9,7 +9,6 @@ import LanguageSwitcher from "./language-switcher";
 
 const NAV_ITEMS = [
   { href: "/", key: "home" },
-  { href: "/alternativas", key: "alternatives" },
   { href: "/help", key: "help" },
 ] as const;
 

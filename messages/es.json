@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "MobiFit - App para Anotar Entrenamientos, Registrar Pesos y Motivación",
-    "description": "MobiFit es la aplicación completa para anotar tus series, pesos y repeticiones, seguir el progreso de tus entrenamientos y mantener la motivación en el gimnasio. Funciona 100% sin conexión con videos de ejercicios, desafíos grupales y entrenadores personales de IA. La mejor alternativa a Hevy, Lyfta y Gymrats.",
+    "description": "MobiFit es la aplicación completa para anotar tus series, pesos y repeticiones, seguir el progreso de tus entrenamientos y mantener la motivación en el gimnasio. Funciona entrenamientos sin conexión, con videos de ejercicios, desafíos grupales y entrenadores personales de IA. La mejor alternativa a Hevy, Lyfta y Gymrats.",
     "keywords": "anotar entrenamientos, registrar pesos, seguimiento de entrenamiento, motivación gimnasio, app de pesas, ficha de gimnasio, alternativa a Hevy, alternativa a Lyfta, alternativa a Gymrats, entrenador personal IA, desafíos fitness, entrenar sin internet"
   },
   "banner": {
@@ -27,7 +27,7 @@
     "hero": {
       "eyebrow": "Guía Comparativa de Aplicaciones",
       "title": "¿Buscas la mejor forma de anotar entrenamientos, registrar pesos y mantener la motivación?",
-      "description": "MobiFit une la facilidad de registro de series de Hevy, la interfaz limpia de Lyfta y la motivación social de Gymrats — con soporte sin conexión completo y entrenadores personales de Inteligencia Artificial."
+      "description": "MobiFit une la facilidad de registro de series de Hevy, la interfaz limpia de Lyfta y la motivación social de Gymrats, con soporte sin conexión completo y entrenadores personales de Inteligencia Artificial."
     },
     "whySwitch": {
       "title": "¿Por qué los deportistas están cambiando a MobiFit?",
@@ -96,7 +96,7 @@
       },
       {
         "question": "¿MobiFit reemplaza a Gymrats para desafíos en grupo?",
-        "answer": "Sí. MobiFit incluye clasificaciones grupales en tiempo real, check-ins diarios y seguimiento de metas, igual que Gymrats, pero también añade registro completo de entrenamientos sin conexión y un entrenador personal con IA, funciones que Gymrats no tiene."
+        "answer": "Sí. MobiFit tiene desafíos grupales con rankings en tiempo real, check-ins diarios y metas, igual que Gymrats, pero también ofrece un registro completo de cargas offline y un entrenador personal con IA. También permite hacer check-in en varios grupos al mismo tiempo de forma gratuita, funcionalidades que Gymrats no tiene."
       },
       {
         "question": "¿Cómo se compara MobiFit con Strong App?",

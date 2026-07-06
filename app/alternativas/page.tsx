@@ -40,7 +40,7 @@ export async function generateMetadata(): Promise<Metadata> {
           url: "/og-image.png",
           width: 1200,
           height: 630,
-          alt: "MobiFit vs Hevy, Lyfta & Gymrats — Alternatives Comparison",
+          alt: "MobiFit vs Hevy, Lyfta & Gymrats: Alternatives Comparison",
         },
       ],
     },
