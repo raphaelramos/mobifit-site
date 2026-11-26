@@ -69,6 +69,7 @@ const PrivacyPolicy: React.FC = () => {
                   {[
                     { href: "#get", text: t('menu.general') },
                     { href: "#how", text: t('menu.informationCollection') },
+                    { href: "#health-data", text: t('menu.healthData') },
                     { href: "#third-party-access", text: t('menu.thirdPartyAccess') },
                     { href: "#data-retention", text: t('menu.dataRetention') },
                     { href: "#security", text: t('menu.security') },
@@ -111,6 +112,29 @@ const PrivacyPolicy: React.FC = () => {
                 </p>
                 <p>
                   {t('sections.informationCollection.contact')}
+                </p>
+              </div>
+
+              <div className="privacy-item" id="health-data">
+                <h3 className="title">{t('sections.healthData.title')}</h3>
+                <p>
+                  {t('sections.healthData.intro')}
+                </p>
+                <ul className="privacy-list">
+                  {(t.raw('sections.healthData.list') as string[]).map((item, index) => (
+                    <li key={index}>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <p>
+                  {t('sections.healthData.note')}
+                </p>
+                <p>
+                  {t('sections.healthData.purpose')}
+                </p>
+                <p>
+                  {t('sections.healthData.sharing')}
                 </p>
               </div>
 

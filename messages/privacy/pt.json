@@ -11,6 +11,7 @@
   "menu": {
     "general": "Geral",
     "informationCollection": "Coleta e uso de informações",
+    "healthData": "Dados de saúde",
     "thirdPartyAccess": "Acesso de terceiros",
     "dataRetention": "Retenção e exclusão de dados",
     "security": "Segurança",
@@ -33,6 +34,19 @@
       ],
       "note": "Não coletamos dados de localização precisa do seu dispositivo móvel.",
   "contact": "Podemos usar as informações fornecidas para contatá-lo quando necessário, para avisos importantes, atualizações do serviço ou comunicações de marketing, sempre que permitido por lei."
+    },
+    "healthData": {
+      "title": "Dados de saúde",
+      "intro": "O Aplicativo pode acessar dados de saúde e condicionamento físico do seu dispositivo para ajudar você a acompanhar sua atividade física. No iOS, esses dados são acessados por meio do Apple HealthKit; no Android, pelo Android Health Connect. O acesso só é concedido após sua permissão explícita no prompt de permissões de saúde do sistema, e você pode revogá-lo a qualquer momento.",
+      "list": [
+        "Treinos (tipo, horário de início e fim, duração, distância e energia gasta)",
+        "Contagem diária de passos",
+        "Energia ativa gasta",
+        "Distância percorrida a pé, corrida, ciclismo ou natação"
+      ],
+      "note": "O Aplicativo apenas lê dados de saúde do Apple HealthKit ou do Health Connect — ele nunca grava dados nesses serviços.",
+      "purpose": "Usamos os dados de saúde exclusivamente para importar suas atividades para o aplicativo: exibi-las no seu feed de atividades, registrá-las como sessões de treino, contabilizá-las em suas metas e desafios em grupo e personalizar sua experiência.",
+      "sharing": "Os dados de saúde importados são armazenados na sua conta e só ficam visíveis para você e, quando aplicável, para os membros dos grupos com os quais você escolher compartilhar suas atividades. Não vendemos dados de saúde a terceiros e não os utilizamos para fins publicitários ou de marketing."
     },
     "thirdPartyAccess": {
       "title": "Acesso de terceiros",

@@ -11,6 +11,7 @@
   "menu": {
     "general": "General",
     "informationCollection": "Information Collection and Use",
+    "healthData": "Health Data",
     "thirdPartyAccess": "Third Party Access",
     "dataRetention": "Data Retention & Deletion",
     "security": "Security",
@@ -33,6 +34,19 @@
       ],
       "note": "The Application does not gather precise information about the location of your mobile device.",
       "contact": "The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions."
+    },
+    "healthData": {
+      "title": "Health Data",
+      "intro": "The Application can access health and fitness data from your device to help you track your physical activity. On iOS, this data is accessed through Apple HealthKit; on Android, through Android Health Connect. Access is only granted after you give explicit permission in the system health permission prompt, and you can revoke it at any time.",
+      "list": [
+        "Workouts (type, start and end time, duration, distance and energy burned)",
+        "Daily step count",
+        "Active energy burned",
+        "Distance walked, run, cycled or swum"
+      ],
+      "note": "The Application only reads health data from Apple HealthKit or Health Connect — it never writes data to them.",
+      "purpose": "We use health data solely to import your activities into the app: to display them in your activity feed, register them as workout sessions, count them toward your goals and group challenges, and personalize your experience.",
+      "sharing": "Imported health data is stored in your account and is only visible to you and, where applicable, to members of groups you choose to share activity with. We do not sell health data to third parties and we do not use it for advertising or marketing purposes."
     },
     "thirdPartyAccess": {
       "title": "Third Party Access",

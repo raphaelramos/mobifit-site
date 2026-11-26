@@ -11,6 +11,7 @@
   "menu": {
     "general": "General",
     "informationCollection": "Recopilación y uso de información",
+    "healthData": "Datos de salud",
     "thirdPartyAccess": "Acceso de terceros",
     "dataRetention": "Retención y eliminación de datos",
     "security": "Seguridad",
@@ -33,6 +34,19 @@
       ],
       "note": "No recopilamos la ubicación precisa de su dispositivo móvil.",
       "contact": "Podemos usar la información que nos facilite para contactarle, cuando sea necesario, para comunicaciones importantes, avisos o actualizaciones de servicio, y, cuando proceda, comunicaciones comerciales permitidas por la ley."
+    },
+    "healthData": {
+      "title": "Datos de salud",
+      "intro": "La Aplicación puede acceder a datos de salud y actividad física de su dispositivo para ayudarle a hacer seguimiento de su actividad. En iOS, estos datos se acceden a través de Apple HealthKit; en Android, a través de Android Health Connect. El acceso solo se concede tras su permiso explícito en el prompt de permisos de salud del sistema, y puede revocarlo en cualquier momento.",
+      "list": [
+        "Entrenamientos (tipo, hora de inicio y fin, duración, distancia y energía quemada)",
+        "Conteo diario de pasos",
+        "Energía activa quemada",
+        "Distancia recorrida a pie, corriendo, en bicicleta o nadando"
+      ],
+      "note": "La Aplicación solo lee datos de salud de Apple HealthKit o Health Connect — nunca escribe datos en ellos.",
+      "purpose": "Utilizamos los datos de salud únicamente para importar sus actividades a la aplicación: mostrarlas en su feed de actividades, registrarlas como sesiones de entrenamiento, contarlas para sus objetivos y desafíos grupales, y personalizar su experiencia.",
+      "sharing": "Los datos de salud importados se almacenan en su cuenta y solo son visibles para usted y, cuando corresponda, para los miembros de los grupos con los que usted elija compartir actividades. No vendemos datos de salud a terceros ni los utilizamos con fines publicitarios o de marketing."
     },
     "thirdPartyAccess": {
       "title": "Acceso de terceros",
