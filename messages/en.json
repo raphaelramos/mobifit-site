@@ -145,5 +145,55 @@
       "home": "Home",
       "current": "Delete Account"
     }
+  },
+  "landing": {
+    "eyebrow": "Your training, in motion",
+    "heroTitle": "Train with purpose.",
+    "heroAccent": "Grow together.",
+    "heroDescription": "Plan your routine, log every set, and see your progress. Group challenges make every check-in count, while the leaderboard gives you a reason to show up tomorrow.",
+    "micro": "Available on iOS and Android",
+    "floatOne": "Challenge your friends",
+    "floatTwo": "Climb the leaderboard",
+    "scroll": "Explore MobiFit",
+    "introKicker": "A routine that grows with you",
+    "introTitle": "Everything clicks when training becomes a habit.",
+    "introDescription": "Plan your workouts, track your progress, and stay motivated.",
+    "quickOne": "Challenge your friends",
+    "quickTwo": "Plan and log workouts",
+    "quickThree": "See your progress",
+    "plan": {
+      "kicker": "Plan",
+      "title": "A plan for where you are now.",
+      "description": "Find workouts for different goals and levels. Organize your week and walk into the gym knowing what comes next.",
+      "tag": "Workout plans"
+    },
+    "train": {
+      "kicker": "Train",
+      "title": "Stay focused on the workout.",
+      "description": "Log sets, weights, and reps with ease. Follow daily goals and keep training even when you are offline.",
+      "tag": "Offline logging"
+    },
+    "track": {
+      "kicker": "Progress",
+      "title": "See how far you have come.",
+      "description": "Your history and charts reveal consistency, weight progression, and muscles trained. Visible progress fuels the next session.",
+      "tag": "Progress insights"
+    },
+    "together": {
+      "kicker": "Together",
+      "title": "Consistency is better together.",
+      "description": "Start challenges with friends, check in, and follow the leaderboard. A little extra motivation to show up again tomorrow.",
+      "tag": "Challenges and rankings"
+    },
+    "ai": {
+      "kicker": "Intelligence on your side",
+      "title": "Guidance that fits your goals.",
+      "description": "Ask MobiFit AI to create workouts, suggest meal plans, and adapt your training to your routine.",
+      "pillOne": "Create a workout",
+      "pillTwo": "Generate a diet"
+    },
+    "ctaKicker": "Your next move",
+    "ctaTitle": "Your next workout could be the start of everything.",
+    "ctaDescription": "Download MobiFit and turn effort into progress."
   }
 }

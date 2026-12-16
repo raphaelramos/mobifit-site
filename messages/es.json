@@ -145,5 +145,55 @@
       "home": "Inicio",
       "current": "Eliminar cuenta"
     }
+  },
+  "landing": {
+    "eyebrow": "Tu entrenamiento, en movimiento",
+    "heroTitle": "Entrena con propósito.",
+    "heroAccent": "Progresa en grupo.",
+    "heroDescription": "Planifica tu rutina, registra cada serie y descubre tu progreso. En los desafíos de grupo, cada actividad cuenta y la clasificación te motiva a volver mañana.",
+    "micro": "Disponible para iOS y Android",
+    "floatOne": "Desafía a tus amigos",
+    "floatTwo": "Sube en la clasificación",
+    "scroll": "Explora MobiFit",
+    "introKicker": "Una rutina que evoluciona contigo",
+    "introTitle": "Todo encaja cuando entrenar se vuelve un hábito.",
+    "introDescription": "Organiza tus entrenamientos, sigue tu progreso y mantén la motivación.",
+    "quickOne": "Desafía a tus amigos",
+    "quickTwo": "Planifica y registra entrenamientos",
+    "quickThree": "Mira tu progreso",
+    "plan": {
+      "kicker": "Planifica",
+      "title": "Un plan para tu momento.",
+      "description": "Encuentra entrenamientos para distintos objetivos y niveles. Organiza tu semana y llega al gimnasio sabiendo qué hacer.",
+      "tag": "Planes de entrenamiento"
+    },
+    "train": {
+      "kicker": "Entrena",
+      "title": "Concéntrate en entrenar.",
+      "description": "Registra series, pesos y repeticiones fácilmente. Sigue tus metas diarias y continúa incluso sin conexión.",
+      "tag": "Registro sin conexión"
+    },
+    "track": {
+      "kicker": "Progresa",
+      "title": "Mira cuánto has avanzado.",
+      "description": "Tu historial y gráficos muestran constancia, progresión de cargas y músculos entrenados. Ver tu progreso motiva a seguir.",
+      "tag": "Progreso en detalle"
+    },
+    "together": {
+      "kicker": "Comparte",
+      "title": "La constancia mejora en grupo.",
+      "description": "Crea desafíos con amigos, registra tu actividad y sigue la clasificación. Más motivación para volver mañana.",
+      "tag": "Desafíos y clasificación"
+    },
+    "ai": {
+      "kicker": "Inteligencia a tu favor",
+      "title": "Ayuda que sigue tus metas.",
+      "description": "Pídele a la IA de MobiFit que cree entrenamientos, sugiera dietas y adapte tus planes a tu rutina.",
+      "pillOne": "Crear entrenamiento",
+      "pillTwo": "Generar dieta"
+    },
+    "ctaKicker": "Tu próximo paso",
+    "ctaTitle": "Tu próximo entrenamiento puede ser el comienzo de todo.",
+    "ctaDescription": "Descarga MobiFit y convierte tu esfuerzo en progreso."
   }
 }

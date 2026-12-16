@@ -145,5 +145,55 @@
       "home": "Início",
       "current": "Excluir Conta"
     }
+  },
+  "landing": {
+    "eyebrow": "Seu treino, em movimento",
+    "heroTitle": "Treine com direção.",
+    "heroAccent": "Evolua em grupo.",
+    "heroDescription": "Planeje sua rotina, registre cada série e veja sua evolução. Nos desafios em grupo, cada check-in conta e o ranking dá mais vontade de voltar amanhã.",
+    "micro": "Disponível para iOS e Android",
+    "floatOne": "Desafie seus amigos",
+    "floatTwo": "Suba no ranking",
+    "scroll": "Explore o MobiFit",
+    "introKicker": "Uma rotina que evolui com você",
+    "introTitle": "Tudo se conecta quando o treino vira hábito.",
+    "introDescription": "Organize seus treinos, acompanhe seu progresso e mantenha a motivação em dia.",
+    "quickOne": "Desafie seus amigos",
+    "quickTwo": "Planeje e registre treinos",
+    "quickThree": "Acompanhe sua evolução",
+    "plan": {
+      "kicker": "Planeje",
+      "title": "Um plano para o seu momento.",
+      "description": "Encontre treinos para diferentes objetivos e níveis. Organize sua semana e entre na academia sabendo o que fazer.",
+      "tag": "Planos de treino"
+    },
+    "train": {
+      "kicker": "Treine",
+      "title": "O foco fica no treino.",
+      "description": "Registre séries, cargas e repetições com facilidade. Acompanhe metas do dia e siga sua rotina mesmo sem internet.",
+      "tag": "Registro offline"
+    },
+    "track": {
+      "kicker": "Evolua",
+      "title": "Veja o quanto você já avançou.",
+      "description": "Seu histórico e seus gráficos mostram consistência, cargas e grupos musculares treinados. Progresso visível dá vontade de ir além.",
+      "tag": "Evolução em detalhes"
+    },
+    "together": {
+      "kicker": "Compartilhe",
+      "title": "Constância é melhor em grupo.",
+      "description": "Crie desafios com amigos, faça check-ins e acompanhe o ranking. Uma dose extra de motivação para aparecer de novo amanhã.",
+      "tag": "Desafios e ranking"
+    },
+    "ai": {
+      "kicker": "Inteligência a seu favor",
+      "title": "Uma ajuda que acompanha sua meta.",
+      "description": "Peça ajuda à IA do MobiFit para criar treinos, gerar sugestões de dieta e adaptar seus planos à sua rotina.",
+      "pillOne": "Criar treino",
+      "pillTwo": "Gerar dieta"
+    },
+    "ctaKicker": "Seu próximo passo",
+    "ctaTitle": "Seu próximo treino pode ser o começo de tudo.",
+    "ctaDescription": "Baixe o MobiFit e transforme esforço em evolução."
   }
 }

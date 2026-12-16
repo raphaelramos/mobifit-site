@@ -135,7 +135,7 @@ export async function renderAlternativesMarkdown() {
   return [
     "---",
     `title: ${alternativesPage.metadata.title}`,
-    `url: ${toAbsoluteUrl("/alternativas")}`,
+    `url: ${toAbsoluteUrl("/alternatives")}`,
     `lang: ${AI_FIXED_LOCALE}`,
     "---",
     "",
@@ -212,7 +212,7 @@ export async function renderLlmsTxt() {
     "## Primary Documentation & Links",
     "",
     `- [MobiFit Home](${toAbsoluteUrl("/")}): Main application overview`,
-    `- [Alternatives & Comparisons](${toAbsoluteUrl("/alternativas")}): Compare MobiFit with Hevy, Lyfta, Gymrats, Strong, and Fitbod`,
+    `- [Alternatives & Comparisons](${toAbsoluteUrl("/alternatives")}): Compare MobiFit with Hevy, Lyfta, Gymrats, Strong, and Fitbod`,
     `- [Help & FAQ](${toAbsoluteUrl("/help")}): Frequently asked questions and usage guides`,
     `- [Full LLM Specification](${toAbsoluteUrl("/llms-full.txt")}): Complete documentation file for AI models`,
     `- [Privacy Policy](${toAbsoluteUrl("/privacy")}): Data handling and privacy policies`,
@@ -374,7 +374,7 @@ export async function renderMarkdownForPath(pathname: string) {
   switch (pathname) {
     case "/":
       return renderHomeMarkdown();
-    case "/alternativas":
+    case "/alternatives":
       return renderAlternativesMarkdown();
     case "/help":
       return renderHelpMarkdown();

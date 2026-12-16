@@ -17,10 +17,10 @@ export default function Platform({ className }: PlatformProps) {
           aria-label="Download MobiFit no Google Play"
         >
           <Image
-            src="/images/extra/footer/play.png"
+            src="/images/extra/footer/play.webp"
             alt="Google Play"
-            width={170}
-            height={58}
+            width={1040}
+            height={360}
             style={{ height: "auto" }}
           />
         </a>
@@ -33,10 +33,10 @@ export default function Platform({ className }: PlatformProps) {
           aria-label="Download MobiFit na App Store"
         >
           <Image
-            src="/images/extra/footer/app.png"
+            src="/images/extra/footer/app.webp"
             alt="App Store"
-            width={171}
-            height={59}
+            width={1040}
+            height={360}
             style={{ height: "auto" }}
           />
         </a>

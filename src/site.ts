@@ -16,7 +16,7 @@ export const SITEMAP_ROUTES: SitemapEntry[] = [
     priority: 1,
   },
   {
-    path: "/alternativas",
+    path: "/alternatives",
     changeFrequency: "weekly",
     priority: 0.9,
   },
