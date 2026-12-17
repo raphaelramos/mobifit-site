@@ -1164,7 +1164,7 @@ iframe {
   letter-spacing:.18em;
   text-transform:uppercase}
 .land-hero h1 {
-  font-size:clamp(3.4rem,6.2vw,6.6rem);
+  font-size:clamp(3.2rem,5.8vw,6.2rem);
   line-height:1.02;
   margin:0 0 28px}
 .land-hero h1 em {
@@ -1456,7 +1456,7 @@ iframe {
 .land-hero {
   padding-top:125px}
 .land-hero h1 {
-  font-size:3.35rem}
+  font-size:3.15rem}
 .land-hero-copy>p {
   font-size:.95rem}
 .land-hero-art {
