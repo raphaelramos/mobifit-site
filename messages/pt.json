@@ -150,14 +150,14 @@
     "eyebrow": "Seu treino, em movimento",
     "heroTitle": "Treine com direção.",
     "heroAccent": "Evolua em grupo.",
-    "heroDescription": "Planeje sua rotina, registre cada série e veja sua evolução. Nos desafios em grupo, cada check-in conta e o ranking dá mais vontade de voltar amanhã.",
+    "heroDescription": "Planeje sua rotina, registre cada série e acompanhe sua evolução. Nos desafios em grupo, faça check-ins e veja sua posição no ranking.",
     "micro": "Disponível para iOS e Android",
     "floatOne": "Desafie seus amigos",
     "floatTwo": "Suba no ranking",
     "scroll": "Explore o MobiFit",
     "introKicker": "Uma rotina que evolui com você",
-    "introTitle": "Tudo se conecta quando o treino vira hábito.",
-    "introDescription": "Organize seus treinos, acompanhe seu progresso e mantenha a motivação em dia.",
+    "introTitle": "Tudo para organizar sua rotina de treino.",
+    "introDescription": "Planeje seus treinos, acompanhe seu progresso e consulte seu histórico em um só lugar.",
     "quickOne": "Desafie seus amigos",
     "quickTwo": "Planeje e registre treinos",
     "quickThree": "Acompanhe sua evolução",
@@ -176,13 +176,13 @@
     "track": {
       "kicker": "Evolua",
       "title": "Veja o quanto você já avançou.",
-      "description": "Seu histórico e seus gráficos mostram consistência, cargas e grupos musculares treinados. Progresso visível dá vontade de ir além.",
+      "description": "Seu histórico e seus gráficos mostram sua frequência, cargas e grupos musculares treinados. Compare seus resultados ao longo do tempo.",
       "tag": "Evolução em detalhes"
     },
     "together": {
       "kicker": "Compartilhe",
-      "title": "Constância é melhor em grupo.",
-      "description": "Crie desafios com amigos, faça check-ins e acompanhe o ranking. Uma dose extra de motivação para aparecer de novo amanhã.",
+      "title": "Treine com amigos e acompanhe os resultados.",
+      "description": "Crie desafios, faça check-ins e acompanhe o ranking em tempo real.",
       "tag": "Desafios e ranking"
     },
     "ai": {
@@ -193,7 +193,7 @@
       "pillTwo": "Gerar dieta"
     },
     "ctaKicker": "Seu próximo passo",
-    "ctaTitle": "Seu próximo treino pode ser o começo de tudo.",
-    "ctaDescription": "Baixe o MobiFit e transforme esforço em evolução."
+    "ctaTitle": "Organize seu próximo treino no MobiFit.",
+    "ctaDescription": "Planeje sua rotina, registre cada série e acompanhe sua evolução no app."
   }
 }

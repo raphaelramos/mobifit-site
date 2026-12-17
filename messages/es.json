@@ -150,14 +150,14 @@
     "eyebrow": "Tu entrenamiento, en movimiento",
     "heroTitle": "Entrena con propósito.",
     "heroAccent": "Progresa en grupo.",
-    "heroDescription": "Planifica tu rutina, registra cada serie y descubre tu progreso. En los desafíos de grupo, cada actividad cuenta y la clasificación te motiva a volver mañana.",
+    "heroDescription": "Planifica tu rutina, registra cada serie y sigue tu progreso. En los desafíos de grupo, registra tu actividad y consulta tu posición en la clasificación.",
     "micro": "Disponible para iOS y Android",
     "floatOne": "Desafía a tus amigos",
     "floatTwo": "Sube en la clasificación",
     "scroll": "Explora MobiFit",
     "introKicker": "Una rutina que evoluciona contigo",
-    "introTitle": "Todo encaja cuando entrenar se vuelve un hábito.",
-    "introDescription": "Organiza tus entrenamientos, sigue tu progreso y mantén la motivación.",
+    "introTitle": "Todo para organizar tu rutina de entrenamiento.",
+    "introDescription": "Planifica tus entrenamientos, sigue tu progreso y consulta tu historial en un solo lugar.",
     "quickOne": "Desafía a tus amigos",
     "quickTwo": "Planifica y registra entrenamientos",
     "quickThree": "Mira tu progreso",
@@ -176,13 +176,13 @@
     "track": {
       "kicker": "Progresa",
       "title": "Mira cuánto has avanzado.",
-      "description": "Tu historial y gráficos muestran constancia, progresión de cargas y músculos entrenados. Ver tu progreso motiva a seguir.",
+      "description": "Tu historial y gráficos muestran tu frecuencia, cargas y músculos entrenados. Compara tus resultados a lo largo del tiempo.",
       "tag": "Progreso en detalle"
     },
     "together": {
       "kicker": "Comparte",
-      "title": "La constancia mejora en grupo.",
-      "description": "Crea desafíos con amigos, registra tu actividad y sigue la clasificación. Más motivación para volver mañana.",
+      "title": "Entrena con amigos y consulta los resultados.",
+      "description": "Crea desafíos, registra tu actividad y sigue la clasificación en tiempo real.",
       "tag": "Desafíos y clasificación"
     },
     "ai": {
@@ -193,7 +193,7 @@
       "pillTwo": "Generar dieta"
     },
     "ctaKicker": "Tu próximo paso",
-    "ctaTitle": "Tu próximo entrenamiento puede ser el comienzo de todo.",
-    "ctaDescription": "Descarga MobiFit y convierte tu esfuerzo en progreso."
+    "ctaTitle": "Organiza tu próximo entrenamiento con MobiFit.",
+    "ctaDescription": "Planifica tu rutina, registra cada serie y sigue tu progreso en la app."
   }
 }

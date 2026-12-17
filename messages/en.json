@@ -150,14 +150,14 @@
     "eyebrow": "Your training, in motion",
     "heroTitle": "Train with purpose.",
     "heroAccent": "Grow together.",
-    "heroDescription": "Plan your routine, log every set, and see your progress. Group challenges make every check-in count, while the leaderboard gives you a reason to show up tomorrow.",
+    "heroDescription": "Plan your routine, log every set, and track your progress. In group challenges, check in and see your place on the leaderboard.",
     "micro": "Available on iOS and Android",
     "floatOne": "Challenge your friends",
     "floatTwo": "Climb the leaderboard",
     "scroll": "Explore MobiFit",
     "introKicker": "A routine that grows with you",
-    "introTitle": "Everything clicks when training becomes a habit.",
-    "introDescription": "Plan your workouts, track your progress, and stay motivated.",
+    "introTitle": "Everything you need to organize your training.",
+    "introDescription": "Plan workouts, track your progress, and review your history in one place.",
     "quickOne": "Challenge your friends",
     "quickTwo": "Plan and log workouts",
     "quickThree": "See your progress",
@@ -176,13 +176,13 @@
     "track": {
       "kicker": "Progress",
       "title": "See how far you have come.",
-      "description": "Your history and charts reveal consistency, weight progression, and muscles trained. Visible progress fuels the next session.",
+      "description": "Your history and charts show your training frequency, weights, and muscles trained. Compare your results over time.",
       "tag": "Progress insights"
     },
     "together": {
       "kicker": "Together",
-      "title": "Consistency is better together.",
-      "description": "Start challenges with friends, check in, and follow the leaderboard. A little extra motivation to show up again tomorrow.",
+      "title": "Train with friends and follow your results.",
+      "description": "Create challenges, check in, and follow the leaderboard in real time.",
       "tag": "Challenges and rankings"
     },
     "ai": {
@@ -193,7 +193,7 @@
       "pillTwo": "Generate a diet"
     },
     "ctaKicker": "Your next move",
-    "ctaTitle": "Your next workout could be the start of everything.",
-    "ctaDescription": "Download MobiFit and turn effort into progress."
+    "ctaTitle": "Organize your next workout with MobiFit.",
+    "ctaDescription": "Plan your routine, log every set, and track your progress in the app."
   }
 }
