@@ -7,8 +7,8 @@ import Script from "next/script";
 
 type FaqItem = { question: string; answer: string };
 
-function Phone({ locale, screen, label, className = "" }: { locale: string; screen: string; label: string; className?: string }) {
-  return <div className={`land-phone ${className}`}><div className="land-phone-screen"><Image src={`/images/screens/${locale}/${screen}.png`} alt={label} width={1206} height={2622} sizes="(max-width: 700px) 52vw, 310px" /></div></div>;
+function Phone({ locale, screen, label, className = "", isLcp = false }: { locale: string; screen: string; label: string; className?: string; isLcp?: boolean }) {
+  return <div className={`land-phone ${className}`}><div className="land-phone-screen"><Image src={`/images/screens/${locale}/${screen}.png`} alt={label} width={1206} height={2622} sizes="(max-width: 700px) 52vw, 310px" preload={isLcp} fetchPriority={isLcp ? "high" : undefined} /></div></div>;
 }
 
 export default async function Home() {
@@ -24,7 +24,7 @@ export default async function Home() {
     <Script id="mobifit-schema-faq" type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"FAQPage",mainEntity:faqItems.map(item=>({"@type":"Question",name:item.question,acceptedAnswer:{"@type":"Answer",text:item.answer}}))})}} />
     <section className="land-hero"><div className="container land-hero-inner">
       <div className="land-hero-copy"><h1>{t("landing.heroTitle")}<em>{t("landing.heroAccent")}</em></h1><p>{t("landing.heroDescription")}</p><Platform className="land-stores" /></div>
-      <div className="land-hero-art"><div className="land-orbit land-orbit-one" /><div className="land-orbit land-orbit-two" /><Phone locale={lang} screen="home" label={t("landing.train.title")} className="land-hero-phone land-hero-phone-back" /><Phone locale={lang} screen="groups-ranking" label={t("landing.together.title")} className="land-hero-phone land-hero-phone-front" /><span className="land-float land-float-top">✦ {t("landing.floatOne")}</span><span className="land-float land-float-bottom">↗ {t("landing.floatTwo")}</span></div>
+      <div className="land-hero-art"><div className="land-orbit land-orbit-one" /><div className="land-orbit land-orbit-two" /><Phone locale={lang} screen="home" label={t("landing.train.title")} className="land-hero-phone land-hero-phone-back" /><Phone locale={lang} screen="groups-ranking" label={t("landing.together.title")} className="land-hero-phone land-hero-phone-front" isLcp /><span className="land-float land-float-top">✦ {t("landing.floatOne")}</span><span className="land-float land-float-bottom">↗ {t("landing.floatTwo")}</span></div>
     </div></section>
     <section className="land-intro" id="features"><div className="container"><span className="land-kicker">01 / {t("landing.introKicker")}</span><div className="land-intro-grid"><h2>{t("landing.introTitle")}</h2><p>{t("landing.introDescription")}</p></div><div className="land-quick-grid"><div><strong>01</strong><span>{t("landing.quickOne")}</span></div><div><strong>02</strong><span>{t("landing.quickTwo")}</span></div><div><strong>03</strong><span>{t("landing.quickThree")}</span></div></div></div></section>
     <section className="land-journey"><div className="container">{steps.map((step,index)=><article className={`land-step land-step-${step}`} key={step}><div className="land-step-copy"><span className="land-kicker">0{index+2} / {t(`landing.${step}.kicker`)}</span><h2>{t(`landing.${step}.title`)}</h2><p>{t(`landing.${step}.description`)}</p><span className="land-step-tag">{t(`landing.${step}.tag`)}</span></div><div className="land-step-visual"><div className="land-visual-glow"/><Phone locale={lang} screen={screens[index]} label={t(`landing.${step}.title`)} /></div></article>)}</div></section>

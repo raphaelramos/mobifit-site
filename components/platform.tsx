@@ -21,6 +21,7 @@ export default function Platform({ className }: PlatformProps) {
             alt="Google Play"
             width={1040}
             height={360}
+            sizes="(max-width: 700px) min(43vw, 190px), (max-width: 833px) 150px, (max-width: 1211px) 18vw, 218px"
             style={{ height: "auto" }}
           />
         </a>
@@ -37,6 +38,7 @@ export default function Platform({ className }: PlatformProps) {
             alt="App Store"
             width={1040}
             height={360}
+            sizes="(max-width: 700px) min(43vw, 190px), (max-width: 833px) 150px, (max-width: 1211px) 18vw, 218px"
             style={{ height: "auto" }}
           />
         </a>

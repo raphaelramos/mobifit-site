@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "title": "MobiFit - App para Anotar Entrenamientos, Registrar Pesos y Motivación",
-    "description": "MobiFit es la aplicación completa para anotar tus series, pesos y repeticiones, seguir el progreso de tus entrenamientos y mantener la motivación en el gimnasio. Funciona entrenamientos sin conexión, con videos de ejercicios, desafíos grupales y entrenadores personales de IA. La mejor alternativa a Hevy, Lyfta y Gymrats.",
-    "keywords": "anotar entrenamientos, registrar pesos, seguimiento de entrenamiento, motivación gimnasio, app de pesas, ficha de gimnasio, alternativa a Hevy, alternativa a Lyfta, alternativa a Gymrats, entrenador personal IA, desafíos fitness, entrenar sin internet"
+    "title": "MobiFit - App para el Gym y tus Entrenamientos",
+    "description": "Organiza tus rutinas con MobiFit, tu app para el gym: registra series y pesos, sigue tu progreso y consulta tu historial sin conexión. Únete a desafíos grupales y entrena con ayuda de IA.",
+    "keywords": "app gym, app para el gym, app para entrenar, app de entrenamiento, app de gimnasio, rutina de gimnasio, registrar entrenamientos, seguimiento de entrenamiento, entrenar sin conexión, desafíos fitness"
   },
   "banner": {
     "title": "Transforma tus entrenamientos y mantén la motivación con MobiFit!",
@@ -148,16 +148,16 @@
   },
   "landing": {
     "eyebrow": "Tu entrenamiento, en movimiento",
-    "heroTitle": "Entrena con propósito.",
+    "heroTitle": "Tu app para el gym y tus entrenamientos.",
     "heroAccent": "Progresa en grupo.",
-    "heroDescription": "Planifica tu rutina, registra cada serie y sigue tu progreso. En los desafíos de grupo, registra tu actividad y consulta tu posición en la clasificación.",
+    "heroDescription": "Planifica tus entrenamientos, registra cada serie y sigue tu progreso. Consulta tu historial sin conexión y participa en desafíos grupales para ver tu posición en la clasificación.",
     "micro": "Disponible para iOS y Android",
     "floatOne": "Desafía a tus amigos",
     "floatTwo": "Sube en la clasificación",
     "scroll": "Explora MobiFit",
     "introKicker": "Una rutina que evoluciona contigo",
-    "introTitle": "Todo para organizar tu rutina de entrenamiento.",
-    "introDescription": "Planifica tus entrenamientos, sigue tu progreso y consulta tu historial en un solo lugar.",
+    "introTitle": "Planifica, registra y sigue tus entrenamientos.",
+    "introDescription": "Usa una app de entrenamiento para organizar tus rutinas, registrar series y pesos y consultar tu historial con el tiempo.",
     "quickOne": "Desafía a tus amigos",
     "quickTwo": "Planifica y registra entrenamientos",
     "quickThree": "Mira tu progreso",

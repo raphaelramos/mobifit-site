@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "title": "MobiFit - Workout Logger, Progress Tracker & Gym Motivation App",
-    "description": "MobiFit is the ultimate app to log your sets, weights, and reps, track your workout progress, and stay motivated at the gym. Works workouts offline, with HD exercise videos, group challenges, and AI personal trainer agents. The top alternative to Hevy, Lyfta, and Gymrats.",
-    "keywords": "workout logger, track workouts, gym motivation app, log sets and weights, workout tracker, weightlifting log, gym consistency, Hevy alternative, Lyfta alternative, Gymrats alternative, AI personal trainer, offline fitness tracker"
+    "title": "MobiFit - Workout Tracker & Gym Training App",
+    "description": "Track workouts with MobiFit: plan routines, log sets, weights, and reps, and follow your progress. Train offline with exercise videos, group challenges, and AI workout guidance.",
+    "keywords": "workout tracker app, workout tracking, gym workout app, workout planner, log sets and weights, weightlifting log, offline workout tracker, gym challenges, AI workout planner"
   },
   "banner": {
     "title": "Transform your workouts & stay motivated with MobiFit!",
@@ -148,16 +148,16 @@
   },
   "landing": {
     "eyebrow": "Your training, in motion",
-    "heroTitle": "Train with purpose.",
-    "heroAccent": "Grow together.",
-    "heroDescription": "Plan your routine, log every set, and track your progress. In group challenges, check in and see your place on the leaderboard.",
+    "heroTitle": "A workout tracker app for your routine.",
+    "heroAccent": "Progress together.",
+    "heroDescription": "Plan workouts, log every set, and track your progress. Keep your workout history available offline, and join group challenges to see your place on the leaderboard.",
     "micro": "Available on iOS and Android",
     "floatOne": "Challenge your friends",
     "floatTwo": "Climb the leaderboard",
     "scroll": "Explore MobiFit",
     "introKicker": "A routine that grows with you",
-    "introTitle": "Everything you need to organize your training.",
-    "introDescription": "Plan workouts, track your progress, and review your history in one place.",
+    "introTitle": "Plan workouts, log training, and follow your progress.",
+    "introDescription": "Use one workout tracker to plan routines, record sets and weights, and review your training history over time.",
     "quickOne": "Challenge your friends",
     "quickTwo": "Plan and log workouts",
     "quickThree": "See your progress",

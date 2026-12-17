@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "title": "MobiFit - App para Anotar Treinos, Rastrear Evolução e Manter a Motivação",
-    "description": "O MobiFit é o aplicativo completo para anotar suas séries e cargas, rastrear a evolução dos seus treinos e manter a motivação na academia. Funciona com treinos offline, vídeos de exercícios, desafios em grupo e personal trainer com IA. A principal alternativa ao Hevy, Lyfta e Gymrats.",
-    "keywords": "anotar treinos, rastrear treino, motivação para treinar, registrar cargas, aplicativo musculação, ficha de treino, acompanhamento de academia, alternativa ao Hevy, alternativa ao Lyfta, alternativa ao Gymrats, personal trainer IA, desafios fitness, treino offline"
+    "title": "MobiFit - Aplicativo de Treino e Academia",
+    "description": "Acompanhe seus treinos com o MobiFit: planeje sua rotina, registre séries e cargas e veja sua evolução. Treine offline com vídeos de exercícios, desafios em grupo e orientação de IA.",
+    "keywords": "aplicativo de treino, app de treino, app de musculação, registrar treino, ficha de treino, acompanhar evolução na academia, treino offline, desafios fitness, treino com IA"
   },
   "banner": {
     "title": "Transforme seus treinos e mantenha a motivação com o MobiFit!",
@@ -148,16 +148,16 @@
   },
   "landing": {
     "eyebrow": "Seu treino, em movimento",
-    "heroTitle": "Treine com direção.",
+    "heroTitle": "Um aplicativo de treino para sua rotina.",
     "heroAccent": "Evolua em grupo.",
-    "heroDescription": "Planeje sua rotina, registre cada série e acompanhe sua evolução. Nos desafios em grupo, faça check-ins e veja sua posição no ranking.",
+    "heroDescription": "Planeje seus treinos, registre cada série e acompanhe sua evolução. Consulte seu histórico mesmo offline e participe de desafios em grupo para acompanhar sua posição no ranking.",
     "micro": "Disponível para iOS e Android",
     "floatOne": "Desafie seus amigos",
     "floatTwo": "Suba no ranking",
     "scroll": "Explore o MobiFit",
     "introKicker": "Uma rotina que evolui com você",
-    "introTitle": "Tudo para organizar sua rotina de treino.",
-    "introDescription": "Planeje seus treinos, acompanhe seu progresso e consulte seu histórico em um só lugar.",
+    "introTitle": "Planeje, registre e acompanhe sua evolução nos treinos.",
+    "introDescription": "Use um app de treino para organizar sua ficha, registrar séries e cargas e consultar seu histórico ao longo do tempo.",
     "quickOne": "Desafie seus amigos",
     "quickTwo": "Planeje e registre treinos",
     "quickThree": "Acompanhe sua evolução",
