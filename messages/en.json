@@ -181,13 +181,13 @@
     },
     "together": {
       "kicker": "Together",
-      "title": "Train with friends and follow your results.",
+      "title": "Train with friends.",
       "description": "Create challenges, check in, and follow the leaderboard in real time.",
       "tag": "Challenges and rankings"
     },
     "ai": {
       "kicker": "Intelligence on your side",
-      "title": "Guidance that fits your goals.",
+      "title": "AI for your fitness goals.",
       "description": "Ask MobiFit AI to create workouts, suggest meal plans, and adapt your training to your routine.",
       "pillOne": "Create a workout",
       "pillTwo": "Generate a diet"

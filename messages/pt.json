@@ -181,13 +181,13 @@
     },
     "together": {
       "kicker": "Compartilhe",
-      "title": "Treine com amigos e acompanhe os resultados.",
+      "title": "Treine com amigos.",
       "description": "Crie desafios, faça check-ins e acompanhe o ranking em tempo real.",
       "tag": "Desafios e ranking"
     },
     "ai": {
       "kicker": "Inteligência a seu favor",
-      "title": "Uma ajuda que acompanha sua meta.",
+      "title": "IA para suas metas de treino.",
       "description": "Peça ajuda à IA do MobiFit para criar treinos, gerar sugestões de dieta e adaptar seus planos à sua rotina.",
       "pillOne": "Criar treino",
       "pillTwo": "Gerar dieta"
