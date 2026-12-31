@@ -2,7 +2,9 @@ import { cookies, headers } from "next/headers";
 
 export const SUPPORTED_LOCALES = ["en", "pt", "es"] as const;
 export type SiteLocale = (typeof SUPPORTED_LOCALES)[number];
-export const DEFAULT_LOCALE: SiteLocale = "en";
+// The unprefixed site is the Portuguese (Brazil) version, which is the
+// primary audience and the version search crawlers should see by default.
+export const DEFAULT_LOCALE: SiteLocale = "pt";
 
 type MessageBundle = {
   baseMessages: typeof import("../../messages/en.json");
@@ -34,10 +36,23 @@ export function resolveLocaleFromValues(
     return normalizedCookieLocale;
   }
 
-  const browserLocale = acceptLanguage?.split(",")[0]?.split("-")[0];
-  const normalizedBrowserLocale = normalizeLocale(browserLocale);
+  const preferredLocales = (acceptLanguage ?? "")
+    .split(",")
+    .map((entry) => {
+      const [tag, ...parameters] = entry.trim().split(";");
+      const quality = parameters
+        .map((parameter) => parameter.trim())
+        .find((parameter) => parameter.startsWith("q="));
 
-  return normalizedBrowserLocale ?? DEFAULT_LOCALE;
+      return {
+        locale: normalizeLocale(tag?.split("-")[0]),
+        quality: quality ? Number(quality.slice(2)) : 1,
+      };
+    })
+    .filter((entry) => entry.locale && entry.quality > 0)
+    .sort((left, right) => right.quality - left.quality);
+
+  return preferredLocales[0]?.locale ?? DEFAULT_LOCALE;
 }
 
 export async function resolveRequestLocale() {

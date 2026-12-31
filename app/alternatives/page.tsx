@@ -52,12 +52,6 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     alternates: {
       canonical: "/alternatives",
-      languages: {
-        en: `${SITE_URL}/alternatives`,
-        pt: `${SITE_URL}/alternatives`,
-        es: `${SITE_URL}/alternatives`,
-        "x-default": `${SITE_URL}/alternatives`,
-      },
     },
   };
 }
